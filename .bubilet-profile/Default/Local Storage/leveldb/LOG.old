@@ -1,0 +1,5 @@
+2026/07/01-18:58:17.124 4d8 Creating DB C:\Users\Emre\Documents\Bilet\.bubilet-profile\Default\Local Storage\leveldb since it was missing.
+2026/07/01-18:58:17.167 4d8 Reusing MANIFEST C:\Users\Emre\Documents\Bilet\.bubilet-profile\Default\Local Storage\leveldb/MANIFEST-000001
+2026/07/01-23:22:56.125 e38 Level-0 table #5: started
+2026/07/01-23:22:56.133 e38 Level-0 table #5: 11301 bytes OK
+2026/07/01-23:22:56.135 e38 Delete type=0 #3

@@ -1,0 +1,26 @@
+[
+  {
+    "subject": "Mabel Matiz",
+    "kind": "person",
+    "enabled": true,
+    "auto_prepare": true,
+    "interval_minutes": 5,
+    "last_checked_at": 1782938901.226636,
+    "next_check_at": 1782939201.226636,
+    "last_signature": "available|Mabel Matiz, Paribu Vadi Açıkhava, 3 Temmuz 2026 Cuma Biletleri | Bubilet|21:00|2500|https://www.bubilet.com.tr/istanbul/etkinlik/-mabel-matiz--/seans/257150",
+    "last_status": "available",
+    "last_prepared_signature": ""
+  },
+  {
+    "subject": "Yıldız Tilbe",
+    "kind": "person",
+    "enabled": true,
+    "auto_prepare": true,
+    "interval_minutes": 5,
+    "last_checked_at": 1782938678.303146,
+    "next_check_at": 1782938978.303146,
+    "last_signature": "not_found",
+    "last_status": "not_found",
+    "last_prepared_signature": ""
+  }
+]

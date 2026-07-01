@@ -1,0 +1,14 @@
+2026/07/01-23:48:27.279 4d34 Reusing MANIFEST C:\Users\Emre\Documents\Bilet\.bubilet-profile\Default\IndexedDB\https_www.bubilet.com.tr_0.indexeddb.leveldb/MANIFEST-000001
+2026/07/01-23:48:27.280 4d34 Recovering log #167
+2026/07/01-23:48:27.280 4d34 Reusing old log C:\Users\Emre\Documents\Bilet\.bubilet-profile\Default\IndexedDB\https_www.bubilet.com.tr_0.indexeddb.leveldb/000167.log 
+2026/07/01-23:48:27.280 4d34 Delete type=2 #166
+2026/07/01-23:48:27.401 40f0 Level-0 table #172: started
+2026/07/01-23:48:27.420 40f0 Level-0 table #172: 956 bytes OK
+2026/07/01-23:48:27.421 40f0 Delete type=0 #167
+2026/07/01-23:48:27.422 45a8 Manual compaction at level-0 from '\x00<\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00=\x00\x00\x00' @ 0 : 0; will stop at '\x00<\x00\x00\x05' @ 1980 : 1
+2026/07/01-23:48:27.423 45a8 Compacting 1@0 + 1@1 files
+2026/07/01-23:48:27.429 45a8 Generated table #173@0: 495 keys, 6281 bytes
+2026/07/01-23:48:27.429 45a8 Compacted 1@0 + 1@1 files => 6281 bytes
+2026/07/01-23:48:27.430 45a8 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/07/01-23:48:27.430 45a8 Delete type=2 #172
+2026/07/01-23:48:27.431 45a8 Manual compaction at level-0 from '\x00<\x00\x00\x05' @ 1980 : 1 .. '\x00=\x00\x00\x00' @ 0 : 0; will stop at (end)

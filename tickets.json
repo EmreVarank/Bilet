@@ -1,0 +1,50 @@
+[
+  {
+    "subject": "Mavi Ekip",
+    "kind": "group",
+    "has_ticket": true,
+    "source": "seed"
+  },
+  {
+    "subject": "Ahmet Yilmaz",
+    "kind": "person",
+    "has_ticket": false,
+    "source": "seed"
+  },
+  {
+    "subject": "hey",
+    "kind": "person",
+    "has_ticket": true,
+    "source": "learned-by-user"
+  },
+  {
+    "subject": "mabel matiz",
+    "kind": "person",
+    "has_ticket": true,
+    "source": "bubilet"
+  },
+  {
+    "subject": "cem adrian",
+    "kind": "person",
+    "has_ticket": true,
+    "source": "bubilet"
+  },
+  {
+    "subject": "mahmut orhan",
+    "kind": "person",
+    "has_ticket": true,
+    "source": "bubilet"
+  },
+  {
+    "subject": "melek mosso",
+    "kind": "person",
+    "has_ticket": true,
+    "source": "bubilet"
+  },
+  {
+    "subject": "mert demir",
+    "kind": "person",
+    "has_ticket": true,
+    "source": "bubilet"
+  }
+]
